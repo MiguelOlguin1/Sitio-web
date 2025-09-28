@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/styles.css">
+    <script src="../static/app.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">BANCHI</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#servicios">SERVICIOS</a></li>
+            <li><a href="#contacto">CONTACTO</a></li>
+            <li><a href="#acerca">ACERCA</a></li>
+        </ul>
+        <BUtton class="burguer">
+            <span></span>
+            <span></span>
+            <span></span>
+        </BUtton>
+    </nav>
+
+        <header id="inicio" class="hero-section">
+            <h1>Hola mundo</h1>
+            <p>Algo mas xsi</p>
+            <a href="servicios" class="btn-primary">Algo mas</a>
+        </header>
+
+
+        <main>
+            <section id="sevicios" class="cards-container">
+                <h2>No vale verga este pedo</h2>
+                <div class="cards">
+                    <div class="card">
+                        <h3>Preuba 1</h3>
+                        <p>Descripcion</p>  
+                    </div>
+                    <div class="card">
+                        <h3>Preuba 2</h3>
+                        <p>Descripcion</p>  
+                    </div>
+                    <div class="card">
+                        <h3>Preuba 3</h3>
+                        <p>Descripcion</p>  
+                    </div>
+                </div>
+            </section>
+            <section id="contacto" class="contact-section">
+                <h2>Contacto</h2>
+                <form id="contact-form" method="post" action="/send_email">
+                    <input type="text" name="Nombre" placeholder="Nombre" required>
+                    <input type="email" name="Correo" placeholder="Correo Electronico" required>
+                    <textarea name="mensaje" placeholder="Mensaje" required></textarea>
+                    <button type="submit">Enviar</button>
+                </form>
+            </section>
+                <!--Contenedor de mensajes rapidos-->
+            <div id="flash-messages" class="flash-messages"></div>
+
+            <section id="acerca" class="about-section">
+                <h2>Nosotros</h2>
+                <p>Porque porque</p>
+            </section>
+        </main>
+
+
+        <footer>
+            <p>&copy; 2025 no vale verga este pedo</p>
+        </footer>
+</body>
+</html>
